@@ -1,0 +1,7 @@
+ctx.moveTo(obj.x, obj.y + obj.h); // Bottom Left
+        ctx.lineTo(obj.x + obj.w, obj.y); // Top Right
+        ctx.lineTo(obj.x + obj.w, obj.y + obj.h); // Bottom Right
+
+        ctx.moveTo(obj.x, obj.y + obj.h); // Bottom Left
+        ctx.lineTo(obj.x, obj.y); // Top Left
+        ctx.lineTo(obj.x + obj.w, obj.y + obj.h); // Bottom Right
